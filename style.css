@@ -51,18 +51,18 @@ body {
         max-width: 100%;
     }
     
-    &[course] {
+    &[course]:not([course="pss"], [course="vcutm"], [course="cotmc"]) {
         background-size: cover;
         background-position-y: 33.3%;
         background-attachment: fixed;
         image-rendering: pixelated;
     }
 
-    &[course="bob"] {
+    &:is([course="bob"], [course="tsa"]) {
         background-image: var(--overlay-2), url("images/backgrounds/1.png");
     }
 
-    &[course="wf"] {
+    &:is([course="wf"], [course="totwc"], [course="wmotr"]) {
         background-image: var(--overlay-2), url("images/backgrounds/2.png");
     }
 
@@ -83,7 +83,7 @@ body {
         background-size: contain;
     }
 
-    &[course="lll"] {
+    &:is([course="lll"], [course="bitfs"]) {
         background-image: var(--overlay-2), url("images/backgrounds/6.png");
     }
 
@@ -118,6 +118,14 @@ body {
 
     &[course="rr"] {
         background-image: var(--overlay-2), url("images/backgrounds/2.png");
+    }
+
+    &[course="bitdw"] {
+        background-image: var(--overlay-1), url("images/backgrounds/5.png");
+    }
+
+    &[course="bits"] {
+        background-image: var(--overlay-1), url("images/backgrounds/10.png");
     }
 }
 

@@ -559,7 +559,7 @@ img.sprite {
         inset: -1.5rem auto auto -1.5rem;
         width: 3rem;
         height: 3rem;
-        background-image: url("/images/assets/characters/star.png");
+        background-image: url("images/assets/characters/star.png");
     }
 
     &[id]::after {
@@ -569,11 +569,11 @@ img.sprite {
     }
 
     &[id="red-coin"]::after {
-        background-image: url("/images/assets/spinning_red_coin.gif");
+        background-image: url("images/assets/spinning_red_coin.gif");
     }
 
     &[id="100-coin"]::after {
-        background-image: url("/images/assets/spinning_coin.gif");
+        background-image: url("images/assets/spinning_coin.gif");
     }
 
     &:hover {

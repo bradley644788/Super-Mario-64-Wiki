@@ -27,10 +27,6 @@
     scroll-padding: 8.5rem;
 }
 
-::selection {
-    text-shadow: unset;
-}
-
 body {
     background: url("images/background.png"), var(--color-white-1);
     color: var(--color-black-2);
@@ -497,12 +493,12 @@ a .painting {
 
     & > :not(.view-more) {
         counter-increment: course;
-    }
 
-    & > a:not(.view-more) :where(h2, h3)::before {
-        content: "#" counter(course) " - ";
-        font-size: 1.25rem;
-        vertical-align: super;
+        :where(h2, h3)::before {
+            content: "#" counter(course) " - ";
+            font-size: 1.25rem;
+            vertical-align: super;
+        }
     }
 }
 

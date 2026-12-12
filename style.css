@@ -27,6 +27,10 @@
     scroll-padding: 8.5rem;
 }
 
+::selection {
+    text-shadow: unset;
+}
+
 body {
     background: url("images/background.png"), var(--color-white-1);
     color: var(--color-black-2);
